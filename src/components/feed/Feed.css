@@ -1,0 +1,54 @@
+/* Container principal do feed */
+.feed-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Card de cada post */
+.feed-card {
+  background: rgba(0, 0, 0, 0.7); /* Fundo escuro */
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Cabeçalho do card: avatar + nome */
+.feed-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* Avatar do usuário (imagem do jogo) */
+.feed-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Nome do usuário */
+.feed-username {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Imagem principal do post (jogo) */
+.feed-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Texto do post */
+.feed-text {
+  font-size: 14px;
+  line-height: 1.5;
+}

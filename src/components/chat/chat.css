@@ -1,0 +1,91 @@
+/* CONTAINER PRINCIPAL DO CHAT
+   Mantém tudo em coluna ocupando a tela inteira */
+.chat-container {
+    display: flex;           /* Define layout flexível */
+    flex-direction: column;  /* Coloca os elementos um abaixo do outro */
+    height: 100vh;           /* Ocupa 100% da altura da tela */
+}
+
+/* CABEÇALHO DO CHAT (perfil + botão voltar) */
+.chat-header {
+    display: flex;           /* Layout flexível */
+    align-items: center;     /* Alinha verticalmente os itens ao centro */
+    gap: 10px;               /* Espaço de 10px entre os elementos */
+    padding: 15px;           /* Espaçamento interno de 15px */
+    background: #222;        /* Cor de fundo do cabeçalho */
+    color: white;            /* Cor do texto branco */
+}
+
+/* BOTÃO DE VOLTAR */
+.back-btn {
+    background: none;        /* Sem fundo */
+    border: none;            /* Sem borda */
+    color: white;            /* Cor do texto branco */
+    font-size: 20px;         /* Tamanho da fonte */
+    cursor: pointer;         /* Cursor muda para mão ao passar o mouse */
+}
+
+/* AVATAR DO CHAT */
+.chat-header-avatar {
+    width: 40px;             /* Largura do avatar */
+    height: 40px;            /* Altura do avatar */
+    border-radius: 50%;      /* Torna a imagem circular */
+}
+
+/* ÁREA DE TODAS AS MENSAGENS */
+.chat-messages {
+    flex: 1;                 /* Ocupa todo espaço disponível dentro do container */
+    padding: 10px;           /* Espaçamento interno */
+    overflow-y: auto;        /* Adiciona scroll vertical se o conteúdo passar do limite */
+    background: #111;        /* Fundo das mensagens */
+}
+
+/* BOLHA PADRÃO DA MENSAGEM */
+.chat-bubble {
+    max-width: 70%;          /* Limita a largura da bolha a 70% da tela/container */
+    padding: 10px 14px;      /* Espaçamento interno da bolha */
+    border-radius: 10px;     /* Bordas arredondadas */
+    margin: 7px 0;           /* Espaço acima e abaixo da bolha */
+    font-size: 15px;         /* Tamanho da fonte do texto */
+    color: white;            /* Cor do texto */
+}
+
+/* MENSAGEM ENVIADA POR VOCÊ */
+.chat-bubble.me {
+    background: #007bff;     /* Fundo azul para diferenciar */
+    margin-left: auto;       /* Empurra a bolha para a direita */
+}
+
+/* MENSAGEM RECEBIDA */
+.chat-bubble.them {
+    background: #333;        /* Fundo escuro para diferenciar das suas mensagens */
+}
+
+/* ÁREA DO INPUT */
+.chat-input-area {
+    display: flex;           /* Layout flexível para campo + botão */
+    padding: 10px;           /* Espaçamento interno */
+    background: #222;        /* Cor de fundo da área de input */
+}
+
+/* CAMPO DE TEXTO */
+.chat-input-area input {
+    flex: 1;                 /* Ocupa todo espaço disponível */
+    padding: 10px;           /* Espaçamento interno */
+    border-radius: 5px;      /* Bordas arredondadas */
+    border: none;            /* Sem borda */
+    outline: none;           /* Remove contorno padrão ao focar */
+    background: #333;        /* Cor de fundo do input */
+    color: white;            /* Cor do texto */
+}
+
+/* BOTÃO ENVIAR */
+.chat-input-area button {
+    margin-left: 10px;       /* Espaço entre input e botão */
+    padding: 10px 15px;      /* Espaçamento interno do botão */
+    border: none;            /* Sem borda */
+    background: #007bff;     /* Fundo azul */
+    color: white;            /* Cor do texto */
+    border-radius: 5px;      /* Bordas arredondadas */
+    cursor: pointer;         /* Cursor de mão ao passar o mouse */
+}

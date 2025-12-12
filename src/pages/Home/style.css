@@ -1,0 +1,158 @@
+/* Imagens */
+img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Container principal */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Título */
+h1 {
+  color: aliceblue;
+  font-size: 28px;
+  text-align: center;
+}
+
+/* Formulário */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: #2E2D4E;
+  width: 90%;
+  max-width: 500px;
+  box-sizing: border-box;
+  align-items: center; /* Centraliza inputs e botão */
+}
+
+.formulario input {
+  border: 3px solid #48456c;
+  border-radius: 30px;
+  height: 40px;
+  background-color: #363653;
+  color: #fff;
+  font-size: 14px;
+  padding-left: 10px;
+  outline: none;
+  width: 100%; /* Inputs ocupam largura total do form */
+  max-width: 400px;
+}
+
+.formulario button {
+  border-radius: 30px;
+  background-color: #8b8ae1;
+  height: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+  width: 50%;
+  min-width: 150px;
+}
+
+.formulario button:hover {
+  opacity: 0.8;
+}
+
+/* Lista de usuários */
+.lista-usuarios {
+  width: 90%;
+  max-width: 600px;
+  max-height: 400px;
+  overflow-y: auto; /* Scroll vertical */
+  overflow-x: hidden; /* Sem scroll horizontal */
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 8px;
+  box-sizing: border-box;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centraliza os cards */
+}
+
+/* Card de usuário */
+.card {
+  background-color: #2E2D4E;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 10px;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 500px;
+}
+
+.card p {
+  margin: 5px 0;
+  text-align: center;
+  width: 100%;
+}
+
+.card p span {
+  font-weight: normal;
+}
+
+.card button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.card button:hover {
+  opacity: 0.5;
+}
+
+/* Botão de login */
+#tela {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  width: 100%;
+}
+
+#tela h3 {
+  background: linear-gradient(135deg, #6a5af9, #58296b);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 15px;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  text-align: center;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+  transition: .3s;
+  display: inline-block;
+}
+
+#tela h3:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.25);
+  cursor: pointer;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .formulario, .lista-usuarios {
+    width: 95%;
+  }
+
+  .card {
+    flex-direction: column;
+    align-items: center;
+  }
+}

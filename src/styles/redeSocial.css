@@ -1,0 +1,73 @@
+/* Container principal da página */
+.redeSocial-container {
+    display: flex; /* sidebar e conteúdo lado a lado */
+    width: 100%;
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #4b1d96, #090014);
+    padding: 20px;
+    box-sizing: border-box;
+
+    /* Centraliza o conteúdo restante */
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+    width: 220px;
+    height: fit-content;
+
+    background: rgba(10, 5, 30, 0.5);
+    border: 1px solid rgba(150, 50, 255, 0.4);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 18px rgba(150, 50, 255, 0.25);
+    flex-shrink: 0;
+}
+
+/* ================= CONTEÚDO PRINCIPAL ================= */
+.content-area {
+    max-width: 650px; /* Largura do feed */
+    width: 100%;
+    background: rgba(10, 5, 30, 0.55);
+    border: 1px solid rgba(150, 50, 255, 0.4);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(150, 50, 255, 0.25);
+    backdrop-filter: blur(10px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza posts dentro do feed */
+}
+
+/* Lista da sidebar */
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li {
+    color: #e7d6ff;
+    font-size: 18px;
+    padding: 12px 0;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.sidebar li:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(180, 90, 255, 0.8);
+}
+
+/* Título */
+.content-area h2, .content-area h1 {
+    color: #dcb7ff;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 26px;
+    text-shadow: 0 0 15px rgba(180, 90, 255, 0.8);
+}

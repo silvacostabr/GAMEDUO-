@@ -1,0 +1,71 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(180deg, #2c2b70, #292f59);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.login-box {
+  background-color: #26284e;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0px 0px 25px #0000003a;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: center;
+}
+
+.login-box h1 {
+  color: #fff;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  background-color: #1f2145;
+  border: 1px solid #3a3b61;
+  outline: none;
+  color: white;
+  font-size: 15px;
+}
+
+.login-box button {
+  background: #8ea4ff;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #111;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  background: #7a90ff;
+}
+
+#tela {
+  background: linear-gradient(90deg, #5f7cff, #8a2bc7);
+  padding: 13px;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+#tela a {
+  text-decoration: none;
+}
+
+#tela h3 {
+  color: #fff;
+  font-size: 14px;
+  margin: 0;
+  padding: 0;
+}

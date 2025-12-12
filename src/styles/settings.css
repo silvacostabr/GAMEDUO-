@@ -1,0 +1,48 @@
+.settings-container {
+    padding: 20px;
+    color: white;
+    width: 100%;
+}
+
+.settings-title {
+    font-size: 26px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.settings-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.settings-item {
+    padding: 12px 16px;
+    background: rgba(0, 0, 0, 0.35);
+    border: 1px solid #444;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.2s;
+}
+
+.settings-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.settings-item.active {
+    background: rgba(0, 255, 200, 0.2);
+    border-color: aqua;
+}
+
+.settings-content {
+    margin-top: 25px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.45);
+    border: 1px solid #555;
+    border-radius: 10px;
+}
+
+.settings-content h3 {
+    margin-bottom: 10px;
+}

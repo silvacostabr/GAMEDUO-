@@ -1,0 +1,155 @@
+/* ---------- MENSAGENS CONTAINER ---------- */
+/* Container que envolve toda a seção de mensagens */
+.messages-container {
+    width: 100%;                  /* ocupa toda a largura */
+    padding: 20px;                /* espaçamento interno */
+    color: #fff;                  /* cor padrão do texto */
+    background: #0f0f0f;          /* fundo escuro */
+    background: linear-gradient(135deg, #5d02c5, #48009b, #fffa00); /* gradiente neon */
+    background-size: 600% 600%;   /* aumenta a área do gradiente para animação */
+    animation: neonGradient 10s ease infinite; /* animação infinita do gradiente */
+}
+
+/* Título das mensagens */
+.msgs-title {
+    font-size: 26px;               /* tamanho da fonte */
+    margin-bottom: 15px;           /* espaço abaixo do título */
+    color: #ff00ff;                /* cor neon rosa */
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff; /* brilho neon */
+}
+
+/* Lista de chats */
+.chat-list {
+    display: flex;                 /* layout flexível */
+    flex-direction: column;        /* empilha os chats verticalmente */
+    gap: 15px;                     /* espaço entre cada chat */
+}
+
+/* Preview de cada chat */
+.chat-preview {
+    background: #1a1a1a;           /* fundo escuro do card */
+    padding: 12px;                  /* espaçamento interno */
+    border-radius: 12px;            /* bordas arredondadas */
+    display: flex;                  /* layout horizontal */
+    align-items: center;            /* centraliza verticalmente */
+    gap: 12px;                      /* espaço entre avatar e texto */
+    cursor: pointer;                /* cursor muda para mão */
+    border: 2px solid #ff007b;     /* borda neon rosa */
+    transition: 0.3s;               /* transição suave para hover */
+}
+
+/* Efeito hover do preview */
+.chat-preview:hover {
+    box-shadow: 0 0 10px #ff007b, 0 0 20px #ff007b; /* brilho neon ao passar mouse */
+}
+
+/* Avatar do chat */
+.chat-avatar {
+    width: 55px;                    /* largura do avatar */
+    height: 55px;                   /* altura do avatar */
+    border-radius: 50%;             /* círculo perfeito */
+    object-fit: cover;              /* ajusta a imagem sem distorcer */
+}
+
+/* Texto da prévia do chat */
+.preview-text {
+    opacity: 0.8;                   /* deixa o texto levemente transparente */
+    color: #00fff7;                  /* cor neon azul */
+}
+
+/* ---------- CHAT CONTAINER ---------- */
+/* Container principal do chat */
+.chat-container {
+    width: 100%;                     /* ocupa toda a largura */
+    height: 100vh;                   /* altura total da tela */
+    padding: 0;                       /* remove padding */
+    color: #fff;                      /* cor padrão do texto */
+    display: flex;                    /* layout flexível */
+    flex-direction: column;           /* empilha elementos verticalmente */
+    background: #0f0f0f;             /* fundo escuro */
+}
+
+/* Header do chat */
+.chat-header {
+    display: flex;                   /* layout horizontal */
+    align-items: center;             /* centraliza verticalmente */
+    gap: 15px;                       /* espaço entre avatar, nome e botão */
+    padding: 15px;                   /* padding interno */
+    background: #ff007b;             /* fundo neon rosa */
+}
+
+/* Botão de voltar */
+.back-btn {
+    background: #ff007b;             /* fundo neon rosa */
+    color: white;                    /* texto branco */
+    border: none;                    /* sem borda */
+    font-size: 18px;                 /* tamanho da fonte */
+    cursor: pointer;                 /* cursor de mão */
+    padding: 8px 12px;               /* espaçamento interno */
+    border-radius: 8px;              /* bordas arredondadas */
+    margin-bottom: 20px;             /* espaço abaixo do botão */
+    display: inline-block;           /* mantém formato inline */
+}
+
+/* Mensagens do chat */
+.chat-messages {
+    flex: 1;                         /* ocupa espaço restante do container */
+    padding: 20px;                   /* padding interno */
+    display: flex;                   /* layout flexível */
+    flex-direction: column;          /* empilha mensagens verticalmente */
+    gap: 12px;                        /* espaço entre mensagens */
+    overflow-y: auto;                /* scroll vertical se necessário */
+}
+
+/* Mensagens recebidas */
+.msg-them {
+    background: #262626;             /* fundo escuro */
+    padding: 10px 14px;              /* padding interno */
+    border-radius: 10px;             /* bordas arredondadas */
+    align-self: flex-start;          /* alinha à esquerda */
+    color: #00fff7;                  /* texto neon azul */
+}
+
+/* Mensagens enviadas */
+.msg-me {
+    background: #ff007b;             /* fundo neon rosa */
+    padding: 10px 14px;              /* padding interno */
+    border-radius: 10px;             /* bordas arredondadas */
+    align-self: flex-end;            /* alinha à direita */
+    color: #fff;                     /* texto branco */
+    text-shadow: 0 0 5px #ff007b;   /* brilho neon no texto */
+}
+
+/* Área de input */
+.chat-input-area {
+    display: flex;                   /* layout horizontal */
+    padding: 10px;                   /* padding interno */
+    background: #111;                /* fundo escuro */
+    gap: 10px;                        /* espaço entre input e botão */
+}
+
+.chat-input-area input {
+    flex: 1;                          /* ocupa todo espaço restante */
+    padding: 10px;                    /* padding interno */
+    border-radius: 8px;               /* bordas arredondadas */
+    border: none;                      /* sem borda */
+    outline: none;                     /* remove contorno ao focar */
+    background: #222;                  /* fundo do input */
+    color: #fff;                       /* texto branco */
+}
+
+.chat-input-area button {
+    background: #ff007b;             /* fundo neon rosa */
+    border: none;                     /* sem borda */
+    padding: 10px 14px;               /* padding interno */
+    color: #fff;                      /* texto branco */
+    border-radius: 8px;               /* bordas arredondadas */
+    cursor: pointer;                  /* cursor de mão */
+}
+
+/* ---------- ANIMAÇÃO NEON ---------- */
+@keyframes neonGradient {
+    0% { background-position: 0% 50%; }     /* início da animação */
+    50% { background-position: 100% 50%; }  /* meio da animação */
+    100% { background-position: 0% 50%; }   /* volta ao início */
+}

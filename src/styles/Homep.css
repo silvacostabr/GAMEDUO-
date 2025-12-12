@@ -1,0 +1,44 @@
+/* Fundo geral neon */
+.home-background {
+    display: flex;             /* Sidebar + conteúdo lado a lado */
+    align-items: flex-start;   /* Alinha no topo */
+    gap: 40px;                 /* Espaço entre sidebar e conteúdo */
+    padding: 40px;
+    min-height: 100vh;
+    width: 100%;
+    
+    background: radial-gradient(circle at top, #4b1d96, #090014);
+    background-size: cover;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    flex-shrink: 0;            /* Não deixa a barra encolher */
+    height: fit-content;
+
+    background: rgba(10, 5, 30, 0.5);
+    border: 1px solid rgba(150, 50, 255, 0.4);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 18px rgba(150, 50, 255, 0.25);
+}
+
+/* ÁREA PRINCIPAL */
+.content-area {
+    flex: 1;                   /* Ocupa o espaço restante */
+    max-width: 650px;          
+
+    background: rgba(10, 5, 30, 0.55);
+    border: 1px solid rgba(150, 50, 255, 0.4);
+    padding: 25px;
+    border-radius: 20px;
+
+    box-shadow: 0 0 25px rgba(150, 50, 255, 0.25);
+    backdrop-filter: blur(10px);
+    
+    display: flex;              /* Para alinhar feed verticalmente */
+    flex-direction: column;
+    gap: 20px;
+}
